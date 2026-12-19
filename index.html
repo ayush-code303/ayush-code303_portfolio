@@ -55,27 +55,14 @@
     <section id="projects" class="section container">
       <h2>Projects</h2>
       <p class="section-intro">
-        A few starter projects I am building to practice layout, styling, and structure.
+        A few starter projects I am building to practice layout, styling, and JavaScript.
       </p>
-      <div class="projects-row">
-        <article class="project-card">
-          <h3>Personal Portfolio</h3>
-          <p>A clean single-page site built with semantic HTML tags and CSS Flexbox.</p>
-          <a href="#" class="project-link">View Project</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Recipe Collection</h3>
-          <p>A simple food recipe page practicing lists, headings, and box model spacing.</p>
-          <a href="#" class="project-link">View Project</a>
-        </article>
-
-        <article class="project-card">
-          <h3>Study Notes Hub</h3>
-          <p>A structured bookmark page styled with CSS variables for consistent colors.</p>
-          <a href="#" class="project-link">View Project</a>
-        </article>
+      <div class="filter-bar" role="group" aria-label="Filter projects by tag">
+        <button type="button" class="filter-btn active" data-filter="All">All</button>
+        <button type="button" class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
+        <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
       </div>
+      <div id="projects-container" class="projects-row" aria-live="polite"></div>
     </section>
 
     <section id="contact" class="section container">
@@ -98,7 +85,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Ayush. Built with HTML &amp; CSS.</p>
+      <p>&copy; 2026 Ayush. Built with HTML, CSS &amp; JavaScript.</p>
     </div>
   </footer>
 </body>
