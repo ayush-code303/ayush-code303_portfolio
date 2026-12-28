@@ -11,20 +11,31 @@
   <header class="site-header">
     <nav class="navbar container" aria-label="Main navigation">
       <a href="#about" class="brand">Ayush</a>
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-      >
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          &#9790; Dark
+        </button>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
       <ul id="primary-nav" class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#repos">GitHub Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -52,17 +63,19 @@
       </div>
     </section>
 
-    <section id="projects" class="section container">
-      <h2>Projects</h2>
+    <section id="repos" class="section container">
+      <h2>My GitHub Projects</h2>
       <p class="section-intro">
-        A few starter projects I am building to practice layout, styling, and JavaScript.
+        Public projects fetched live from the GitHub API, sorted by stars and recent updates.
       </p>
-      <div class="filter-bar" role="group" aria-label="Filter projects by tag">
-        <button type="button" class="filter-btn active" data-filter="All">All</button>
-        <button type="button" class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
-        <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
+      <div class="repo-controls">
+        <label for="language-filter" class="repo-filter-label">Filter by language:</label>
+        <select id="language-filter" class="language-select" disabled>
+          <option value="All">All languages</option>
+        </select>
       </div>
-      <div id="projects-container" class="projects-row" aria-live="polite"></div>
+      <p id="repos-status" class="repos-status" role="status" aria-live="polite">Loading...</p>
+      <div id="repos-container" class="repos-grid" aria-live="polite"></div>
     </section>
 
     <section id="contact" class="section container">
