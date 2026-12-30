@@ -20,6 +20,3 @@ ayush-code303_portfolio/
 │   └── profile.jpg
 └── README.md
 ```
-
-## Viewing Locally
-Open `index.html` directly in any modern web browser. To test the error fallback state, temporarily change `GITHUB_REPOS_URL` in `script.js` to an invalid URL and reload once.
